@@ -1,4 +1,5 @@
-# Bitácora de optimización de código - Unidad 3 de Lenguajes y autómatas II
+# Bitácora de optimización de código
+# Unidad 3 de Lenguajes y Autómatas II
 
 Este repositorio contiene los ejercicios prácticos desarrollados para la unidad de **Optimización** en la asignatura de **Lenguajes y Autómatas II** (Ingeniería en Sistemas Computacionales). El objetivo principal es experimentar con diferentes niveles de optimización, desde la mejora algorítmica básica hasta técnicas avanzadas de vectorización de hardware.
 
